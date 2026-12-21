@@ -1,31 +1,83 @@
-# 🌙 Umbra — Lightweight SoundCloud & YouTube Music Desktop Client
+<div align="center">
 
-**Umbra** (`weddingcake-1/UmbraClient`) is a fast, lightweight, and responsive desktop music client built with **PyQt6** and **VLC**. It combines unofficial **SoundCloud (`api-v2`)** access with a standalone **YouTube Music** tab (no sign-in required), atmospheric themes, and low-overhead background playback.
+# 🌙 Umbra
+
+**Lightweight SoundCloud & YouTube Music Desktop Client**  
+*Fast, responsive desktop player built with **PyQt6** and **VLC** — dual sources, DJ decks, atmospheric themes, and low RAM usage.*
+
+[![Releases](https://img.shields.io/badge/Download-Releases-7c3aed?style=for-the-badge&logo=github)](https://github.com/weddingcake-1/UmbraClient/releases)
+[![VLC](https://img.shields.io/badge/Engine-VLC%2064--bit-ff8800?style=for-the-badge&logo=vlcmediaplayer)](https://www.videolan.org/vlc/)
+[![Support](https://img.shields.io/badge/Support-Donatello-ec4899?style=for-the-badge&logo=ko-fi)](https://donatello.to/weddingcake)
+
+<br />
+
+<img src="https://github.com/user-attachments/assets/3fbab920-7e5a-44ba-88f6-0f546a916df6" width="100%" alt="Umbra — Made For You Section" />
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github.com/user-attachments/assets/dc90f3a1-e4f3-4b5e-945c-5659f5c3ed74" width="100%" alt="Umbra — Home Section" />
+      <sub><b>Home</b> — stats, streak, activity &amp; quick picks</sub>
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github.com/user-attachments/assets/f96066fc-2bf2-4741-9127-c4795ef94a31" width="100%" alt="Umbra — Theme Customisation" />
+      <sub><b>Themes</b> — presets, palettes &amp; live accent tuning</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
 
 ---
 
 ## ✨ Features
 
-- 🎧 **Dual Sources in One App:**
-  - **SoundCloud (`api-v2`):** Search, trending, feed, likes, playlists, track radio, comments, and in-app sign-in.
-  - **YouTube Music (No Account Needed):** Search tracks, artists, and albums, save local likes/playlists and pinned artists (`~/.umbra/ytmusic.json`), or paste `youtube.com` / `youtu.be` links directly into search.
-  - **Downloads:** Save SoundCloud streams and YouTube Music tracks (`mp3` if `ffmpeg` is in `PATH`, otherwise `m4a`).
-- 🎚️ **Sound, Tempo & DJ Decks:** 10-band VLC equalizer with presets and Bass Boost, **Nightcore / Daycore** speed & pitch controls, plus DJ decks (coloring, filter, vocal/instrumental balance, and rhythm effects).
-- 🎨 **Themes & Visuals:** Custom palettes and dimmed wallpapers alongside built-in presets with custom splash screens (**2007theme**, **Aerocore**, **Healthcare**, **Tacticore** light/dark, and **Aurora**), visualizer, LRCLIB lyrics, comments, and **Ranks & Achievements** (`★` or `B`).
-- 💬 **Discord Rich Presence:** Shows your current track, artist, and playback progress directly in Discord.
-- ⚡ **Low Resource Usage & Smoothness Mode:** Frame pacing matched to your monitor refresh rate with automatic background throttling (~200 MB RAM in typical use compared to browser tabs).
-- 🌐 **Built-in Web Engine:** Handles SoundCloud authorization, DataDome challenges, likes, and follows smoothly.
-- 🏝️ **Mini-Player "Island" & Fullscreen:** Compact overlay inside Umbra or always-on-top on Windows, plus a dedicated fullscreen view.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🎧 Dual Sources &amp; Downloads
+- **SoundCloud (`api-v2`):** Search, trending, feed, likes, playlists, track radio, comments, and in-app sign-in.
+- **YouTube Music (No Account Needed):** Search tracks, artists, and albums, save local likes/playlists and pinned artists (`~/.umbra/ytmusic.json`), or paste `youtube.com` / `youtu.be` links straight into search.
+- **Offline Exports:** Save SoundCloud streams and YouTube Music tracks (`mp3` with `ffmpeg` in `PATH`, otherwise `m4a`).
+
+### 🎚️ Sound, Tempo &amp; DJ Decks
+- 10-band VLC equalizer with presets and **Bass Boost**.
+- **Nightcore / Daycore** speed &amp; pitch controls.
+- DJ decks with coloring, filter, vocal/instrumental balance, and rhythm effects.
+
+### 🌐 Built-in Web Engine
+- Smooth SoundCloud authorization, DataDome challenges, likes, and follows.
+
+  </td>
+  <td width="50%" valign="top">
+
+### 🎨 Themes &amp; Visuals
+- Custom palettes and dimmed wallpapers alongside built-in presets with custom splash screens (**2007theme**, **Aerocore**, **Healthcare**, **Tacticore** light/dark, and **Aurora**).
+- Visualizer, LRCLIB lyrics, comments, and **Ranks &amp; Achievements** (`★` or `B`).
+
+### ⚡ Performance &amp; Presence
+- **Low Resource Usage:** Frame pacing synced to monitor refresh rate with automatic background throttling (~200 MB RAM in typical use).
+- **Discord Rich Presence:** Live track, artist, and playback progress in Discord.
+
+### 🏝️ Mini-Player "Island" &amp; Fullscreen
+- Compact overlay inside Umbra or always-on-top on Windows, plus a dedicated fullscreen mode.
+
+  </td>
+</tr>
+</table>
 
 ---
 
-## 📥 Download & Installation
+## 📥 Download &amp; Installation
 
-1. Go to the [**Releases**](https://github.com/weddingcake-1/UmbraClient/releases) page.
-2. Download the latest `Umbra.exe` (or release archive) and unpack it if needed.
-3. Make sure you have [**VLC Media Player (64-bit)**](https://www.videolan.org/vlc/) installed on your PC (or a portable `vlc` folder next to the app).
-4. *(Optional)* Add **`ffmpeg`** to your system `PATH` if you want `mp3` exports for YouTube Music downloads.
-5. Run `Umbra.exe` and enjoy your music!
+1. Open the [**Releases**](https://github.com/weddingcake-1/UmbraClient/releases) page.
+2. Download the latest `Umbra.exe` (or release archive) and extract it if needed.
+3. Install [**VLC Media Player (64-bit)**](https://www.videolan.org/vlc/) (or place a portable `vlc` folder next to the app).
+4. *(Optional)* Add **`ffmpeg`** to `PATH` for `mp3` exports on YouTube Music downloads.
+5. Run `Umbra.exe`.
 
 ---
 
@@ -43,11 +95,15 @@
 | `U` | Toggle mini-player "island" inside Umbra |
 | `Ctrl+Alt+U` | Toggle always-on-top mini-player "island" (`Ctrl+Alt+Shift+U` fallback) |
 | `F` / `F11` | Fullscreen mode (`V` — visualizer, `Q` — queue, `L` — lyrics) |
-| `B` | Ranks & Achievements |
+| `B` | Ranks &amp; Achievements |
 | `Esc` | Close panel / exit fullscreen |
 
 ---
 
 ## ☕ Support
 
-If you like Umbra and want to chip in toward development: **[donatello.to/weddingcake](https://donatello.to/weddingcake)** 🖤
+If you enjoy **Umbra** and want to support development:
+
+<a href="https://donatello.to/weddingcake">
+  <img src="https://img.shields.io/badge/Donate%20on-Donatello-18181b?style=for-the-badge&logo=heart&logoColor=ec4899" alt="Donatello" />
+</a>
