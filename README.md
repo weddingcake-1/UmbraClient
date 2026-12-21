@@ -2,7 +2,7 @@
 
 <img src="https://github.com/user-attachments/assets/9cb9482d-a8ed-490c-a847-f7f175cb7be8" width="120" height="120" alt="Umbra Logo" />
 
-# 🌙 Umbra
+#Umbra
 
 **Lightweight SoundCloud & YouTube Music Desktop Client**  
 *Fast, responsive desktop player built with **PyQt6** and **VLC** — dual sources, DJ decks, atmospheric themes, and low RAM usage.*
