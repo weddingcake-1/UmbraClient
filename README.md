@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://github.com/user-attachments/assets/9cb9482d-a8ed-490c-a847-f7f175cb7be8" width="120" height="120" alt="Umbra Logo" />
+
 # 🌙 Umbra
 
 **Lightweight SoundCloud & YouTube Music Desktop Client**  
@@ -18,11 +20,11 @@
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/dc90f3a1-e4f3-4b5e-945c-5659f5c3ed74" width="100%" alt="Umbra — Home Section" />
+      <img src="https://github.com/user-attachments/assets/f96066fc-2bf2-4741-9127-c4795ef94a31" width="100%" alt="Umbra — Home Section" />
       <sub><b>Home</b> — stats, streak, activity &amp; quick picks</sub>
     </td>
     <td width="50%" align="center">
-      <img src="https://github.com/user-attachments/assets/f96066fc-2bf2-4741-9127-c4795ef94a31" width="100%" alt="Umbra — Theme Customisation" />
+      <img src="https://github.com/user-attachments/assets/dc90f3a1-e4f3-4b5e-945c-5659f5c3ed74" width="100%" alt="Umbra — Theme Customisation" />
       <sub><b>Themes</b> — presets, palettes &amp; live accent tuning</sub>
     </td>
   </tr>
